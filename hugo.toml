@@ -1,0 +1,162 @@
+baseURL = 'https://philly-ai-tech-alliance.github.io/website/'
+languageCode = 'en-us'
+title = 'Philly AI Tech Alliance'
+theme = 'PaperMod'
+
+# Copyright notice
+copyright = "© 2026 Philly AI Tech Alliance. Licensed under MIT License."
+
+# Pagination
+[pagination]
+  pagerSize = 10
+
+# Enable emoji support
+enableEmoji = true
+
+# Enable Git info
+enableGitInfo = false
+
+# Build configuration
+[build]
+  writeStats = true
+
+# Menus configuration
+[menu]
+  [[menu.main]]
+    identifier = "home"
+    name = "Home"
+    url = "/"
+    weight = 10
+
+  [[menu.main]]
+    identifier = "about"
+    name = "About"
+    url = "/about/"
+    weight = 20
+
+  [[menu.main]]
+    identifier = "projects"
+    name = "Projects"
+    url = "/projects/"
+    weight = 30
+
+  [[menu.main]]
+    identifier = "learn"
+    name = "Learn"
+    url = "/learn/"
+    weight = 40
+
+  [[menu.main]]
+    identifier = "events"
+    name = "Events"
+    url = "/events/"
+    weight = 50
+
+  [[menu.main]]
+    identifier = "contribute"
+    name = "Get Involved"
+    url = "/contribute/"
+    weight = 60
+
+# PaperMod theme parameters
+[params]
+  # Site description for SEO
+  description = "Building a thriving community hub for AI practitioners in Philadelphia - where professionals, students, researchers, and business leaders come together to learn, collaborate, and innovate."
+
+  # Keywords for SEO
+  keywords = ["AI", "Machine Learning", "Philadelphia", "Community", "Open Source", "Education", "Technology"]
+
+  # Author
+  author = "Philly AI Tech Alliance"
+
+  # Images for social sharing
+  images = ["/images/og-image.png"]
+
+  # Show reading time
+  ShowReadingTime = true
+
+  # Show share buttons
+  ShowShareButtons = true
+
+  # Show post navigation links
+  ShowPostNavLinks = true
+
+  # Show breadcrumbs
+  ShowBreadCrumbs = true
+
+  # Show code copy buttons
+  ShowCodeCopyButtons = true
+
+  # Show RSS button in page
+  ShowRssButtonInSectionTermList = true
+
+  # Use Hugo's syntax highlighting
+  UseHugoToc = true
+
+  # Show table of contents
+  ShowToc = true
+  TocOpen = false
+
+  # Hide the site title in header
+  hideSiteTitle = false
+
+  # Site icon/logo
+  # logo = "/images/logo.png"
+
+  # Home page configuration
+  [params.homeInfoParams]
+    Title = "Welcome to Philly AI Tech Alliance"
+    Content = """
+Building a thriving community hub for AI practitioners in Philadelphia.
+
+Where professionals, students, researchers, and business leaders come together to **learn**, **collaborate**, and **innovate** at the intersection of artificial intelligence and technology.
+"""
+
+  # Social links
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/Philly-AI-Tech-Alliance"
+
+  [[params.socialIcons]]
+    name = "linkedin"
+    url = "https://linkedin.com/company/philly-ai-tech-alliance"
+
+  [[params.socialIcons]]
+    name = "slack"
+    url = "https://join.slack.com/philly-ai-tech"
+
+  [[params.socialIcons]]
+    name = "email"
+    url = "mailto:hello@philly-ai-tech.org"
+
+# Output formats
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+# Markup configuration
+[markup]
+  [markup.highlight]
+    anchorLineNos = false
+    codeFences = true
+    guessSyntax = false
+    lineNos = true
+    lineNumbersInTable = true
+    noClasses = false
+    style = "monokai"
+    tabWidth = 4
+
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+# Privacy configuration
+[privacy]
+  [privacy.x]
+    enableDNT = true
+  [privacy.youtube]
+    privacyEnhanced = true
+
+# Taxonomies
+[taxonomies]
+  category = "categories"
+  tag = "tags"
